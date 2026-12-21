@@ -1,5 +1,6 @@
 
 // Récupérer les éléments HTML
+const remainingTasks = document.getElementById("remainingTasks");
 const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
 const emptyMessage = document.getElementById("emptyMessage");
@@ -110,6 +111,10 @@ function displayTasks() {
 
     completedTasks.textContent =
         "Terminées : " + completedCount;
+    const remainingCount = tasks.length - completedCount;
+
+    remainingTasks.textContent =
+        "Restantes : " + remainingCount;
 }
 
 // Marquer une tâche comme terminée
