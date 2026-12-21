@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Liste des Tâches</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Ma Liste des Tâches</h1>
+            <p>Organisez votre journée et restez productif !</p>
+        </header>
+
+        <section class="task-form">
+            <h2>Ajouter une tâche</h2>
+
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Écrire une nouvelle tâche..."
+                >
+
+                <button id="addBtn" onclick="addTask()">
+                    Ajouter
+                </button>
+            </div>
+        </section>
+
+        <section class="task-list">
+            <h2>Mes tâches</h2>
+
+            <div class="task-stats">
+                <span id="totalTasks">Total : 0</span>
+                <span id="completedTasks">Terminées : 0</span>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">
+                Aucune tâche pour le moment. Ajoutez votre première tâche !
+            </p>
+        </section>
+
+        <footer>
+            <p>© 2026 - Application Liste des Tâches</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
